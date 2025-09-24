@@ -1,0 +1,99 @@
+.game-container {
+  background: white;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  max-width: 500px;
+  width: 100%;
+}
+
+.game-info {
+  margin-bottom: 2rem;
+}
+
+.game-info p {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  color: #4a5568;
+}
+
+.hint {
+  background: #fed7d7;
+  color: #c53030;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  font-weight: 600;
+  margin: 1rem 0;
+}
+
+.attempts {
+  background: #e6fffa;
+  color: #234e52;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.guess-form {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.guess-form input {
+  padding: 0.75rem 1rem;
+  border: 2px solid #cbd5e0;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  width: 120px;
+  text-align: center;
+}
+
+.guess-form input:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.guess-form button {
+  padding: 0.75rem 1.5rem;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.guess-form button:hover:not(:disabled) {
+  background: #5a67d8;
+}
+
+.guess-form button:disabled {
+  background: #a0aec0;
+  cursor: not-allowed;
+}
+
+.new-game-btn {
+  padding: 0.75rem 1.5rem;
+  background: #48bb78;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.new-game-btn:hover:not(:disabled) {
+  background: #38a169;
+}
+
+.new-game-btn:disabled {
+  background: #a0aec0;
+  cursor: not-allowed;
+}
